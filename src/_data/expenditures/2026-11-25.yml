@@ -1,0 +1,24 @@
+{
+  "location": "Mar-a-Lago, Palm Beach, Florida",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "description": "The schedule places the President at Mar-a-Lago for executive time, a policy meeting, and an evening meeting with NATO Secretary General Mark Rutte. In-window reporting describes the Mar-a-Lago events as official diplomacy and work activity, and no source in the evidence window documents golf or any other leisure/recreational activity on Nov. 25, 2026.",
+      "category": "none"
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Nov. 25, 2026: Trump remained at Mar-a-Lago for executive time, a policy meeting, and an official meeting with NATO Secretary General Mark Rutte. No documented leisure activity was found, so the daily leisure cost is $0.",
+  "tags": [
+    "mar-a-lago",
+    "official-business",
+    "diplomacy",
+    "zero-cost-day"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://usatoday.com/story/news/trump/2026/11/26/trump-talks-nato-putin-ukraine-iran-war-in-thanksgiving-social-media-posts/92971596007",
+    "https://newsweek.com/trump-adds-two-words-that-change-meaning-of-nato-statement-12773417"
+  ]
+}
