@@ -1,0 +1,27 @@
+{
+  "location": "Mar-a-Lago and Trump International Golf Club West Palm Beach, Florida",
+  "activities": [
+    {
+      "name": "Thanksgiving golf outing by presidential motorcade",
+      "cost": 310000,
+      "description": "The White House pool schedule in the roll call shows Trump departed Mar-a-Lago at 8:52 a.m., arrived at Trump International Golf Club West Palm Beach at 9:01 a.m., left at 1:36 p.m., and returned to Mar-a-Lago at 1:45 p.m. Independent in-window reporting also states the president traveled to his West Palm Beach golf club on Thursday, Nov. 26, during his Palm Beach stay. Using the authorized benchmark method for a documented off-site leisure outing, this is estimated as $300,000 for peak off-site Secret Service and staff plus $10,000 for local motorcade travel.",
+      "category": "golf"
+    }
+  ],
+  "total_cost": 310000,
+  "social_description": "On 2026-11-26, Trump spent part of Thanksgiving golfing at Trump International Golf Club West Palm Beach after a motorcade from Mar-a-Lago. Estimated taxpayer leisure cost: $310,000.",
+  "tags": [
+    "golf",
+    "mar-a-lago",
+    "west-palm-beach",
+    "thanksgiving",
+    "motorcade",
+    "off-site-security"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://cbs12.com/news/local/trump-wraps-up-five-day-palm-beach-trip-with-golf-nato-talks-florida-disaster-relief",
+    "https://www.themirror.com/sport/golf/donald-trump-thanksgiving-golf-washington-2124329"
+  ],
+  "social_title": "Trump’s Thanksgiving golf outing in West Palm Beach cost an estimated $310,000"
+}
