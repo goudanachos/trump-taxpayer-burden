@@ -1,0 +1,23 @@
+{
+  "location": "The White House, Washington, D.C.",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "description": "The White House schedule places President Trump at the White House all day for Executive Time, policy meetings in the Oval Office, and signing time. The roll call documents official business only and no leisure or recreational travel, so no leisure-related federal outlay is counted for this date.",
+      "category": "none"
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "On 2026-11-30, Trump was scheduled at the White House for executive time and policy meetings, with no documented leisure activity. Estimated taxpayer leisure cost: $0.",
+  "tags": [
+    "white-house",
+    "official-business",
+    "no-leisure-documented",
+    "zero-cost-day"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "roll_call_provided_in_prompt"
+  ]
+}
