@@ -1,0 +1,24 @@
+{
+  "location": "The White House, Washington, D.C.",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "description": "The roll call places President Trump at the White House throughout the day for executive time, bilateral meetings with the president of Azerbaijan, policy meetings, and Christmas receptions. These are official or ceremonial White House activities, with no documented leisure or recreational travel, so no leisure-related federal outlay is counted for this date.",
+      "category": "none"
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "On 2026-12-01, Trump was at the White House for bilateral meetings, policy sessions, and holiday receptions, with no documented leisure activity. Estimated taxpayer leisure cost: $0.",
+  "tags": [
+    "white-house",
+    "official-business",
+    "diplomacy",
+    "no-leisure-documented",
+    "zero-cost-day"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "roll_call_provided_in_prompt"
+  ]
+}
