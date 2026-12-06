@@ -1,0 +1,27 @@
+{
+  "location": "The White House and The People's House, Washington, D.C.",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "description": "The roll call places President Trump in Washington for Executive Time at the White House, a brief visit to The People's House museum and White House replica, multiple policy meetings, and Christmas receptions. In-window coverage describes the museum stop as an official/public visit near the White House rather than a leisure outing, and no golf, resort trip, or other recreational travel is documented for this date.",
+      "category": "none"
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "On 2026-12-02, Trump remained in Washington for White House meetings and a brief visit to The People's House museum, with no documented leisure activity. Estimated taxpayer leisure cost: $0.",
+  "tags": [
+    "white-house",
+    "washington-dc",
+    "official-business",
+    "museum-visit",
+    "no-leisure-documented",
+    "zero-cost-day"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://whitehouse.gov/gallery/president-donald-j-trump-tours-the-peoples-house-december-2-2026",
+    "https://washingtonpost.com/politics/2026/12/02/trump-touts-white-house-historical-group-after-its-silence-his-changes",
+    "roll_call_provided_in_prompt"
+  ]
+}
