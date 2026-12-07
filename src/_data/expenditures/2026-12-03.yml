@@ -1,0 +1,27 @@
+{
+  "location": "The White House, Washington, D.C., with official trips to the U.S. Department of the Interior and the Ellipse",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "category": "none",
+      "description": "The day’s schedule shows official White House business: intelligence briefing, policy meetings, remarks at the Department of the Interior, a White House Christmas reception, and participation in the National Christmas Tree Lighting on the Ellipse. The available in-window coverage documents these official/public events in Washington and does not show recreational travel such as golf, resort travel, or other leisure activity that would trigger costed leisure outlays under the methodology."
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Dec. 3, 2026: $0 in documented taxpayer-funded leisure costs. Trump remained in Washington for official events at the White House, Interior Department, and National Christmas Tree Lighting, with no documented recreational travel or activity.",
+  "tags": [
+    "white-house",
+    "official-business",
+    "washington-dc",
+    "zero-cost-day",
+    "no-documented-leisure"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-the-2026-national-christmas-tree-lighting/",
+    "https://apnews.com/article/trump-christmas-tree-lighting-091a423f4fbf6b7a4ef37c30a8abe5f6",
+    "https://thehill.com/homenews/administration/6257628-watch-live-donald-trump-white-house-national-christmas-tree-lighting/",
+    "https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law"
+  ]
+}
