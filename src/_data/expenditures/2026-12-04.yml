@@ -1,0 +1,31 @@
+{
+  "location": "En route on official travel from Washington, D.C. to Phoenix, Arizona and Simi Valley, California",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "category": "none",
+      "description": "The day’s schedule and in-window coverage show official presidential travel for a TSMC groundbreaking ceremony in Phoenix and remarks at the Reagan National Defense Forum in Simi Valley, followed by return travel toward Washington. Although the itinerary included multiple flight legs and motorcade movements, the documented purpose was governmental, ceremonial, and political-public in nature rather than recreational leisure such as golf, resort time, or personal vacation activity, so no leisure outlay is counted under the methodology."
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Dec. 4, 2026: $0 in documented leisure costs. Trump’s travel to Arizona and California was for official events—a TSMC groundbreaking and Reagan National Defense Forum remarks—not recreational activity.",
+  "tags": [
+    "official-travel",
+    "phoenix",
+    "simi-valley",
+    "reagan-national-defense-forum",
+    "tsmc",
+    "zero-cost-day",
+    "no-documented-leisure"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
+    "https://www.fox10phoenix.com/news/president-trump-phoenix-tsmc-expansion",
+    "https://www.whitehouse.gov/videos/president-trump-participates-in-a-groundbreaking-ceremony-at-tsmc-in-phoenix-az",
+    "https://www.whitehouse.gov/videos/president-trump-delivers-remarks-to-the-reagan-national-defense-forum/",
+    "https://thehill.com/homenews/administration/6260191-watch-live-donald-trump-reagan-national-defense-forum-california-remarks/",
+    "https://apnews.com/article/trump-reagan-library-defense-forum-fec8f7c7a918f096a7d0c0c3c1af95be"
+  ]
+}
