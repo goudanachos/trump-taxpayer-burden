@@ -1,0 +1,27 @@
+{
+  "location": "Trump National Golf Club Washington DC, Sterling, Virginia area, with return to the White House",
+  "activities": [
+    {
+      "name": "Golf outing at Trump National Golf Club Washington DC",
+      "cost": 310000,
+      "category": "golf",
+      "description": "The White House roll call places the President departing the White House at 10:35 AM for Trump National Golf Club Washington DC and arriving there at 11:09 AM on Dec. 5, 2026. Because this was documented recreational activity at a Trump golf property, the authorized benchmark method applies: estimated off-site Secret Service and staff at $300,000 for the day plus a local motorcade estimated at $10,000, for a total of $310,000. A Bedminster reference appears in the roll call, but the same schedule also shows a same-day White House Christmas reception and return to the White House, so the best-supported leisure determination for the target date is the documented golf-club outing in the Washington area."
+    }
+  ],
+  "total_cost": 310000,
+  "social_description": "Dec. 5, 2026: estimated $310,000 in taxpayer-funded leisure costs for Trump’s golf outing at Trump National Golf Club Washington DC, using benchmark off-site security plus local motorcade costs.",
+  "tags": [
+    "golf",
+    "trump-property",
+    "trump-national-golf-club-washington-dc",
+    "motorcade",
+    "off-site-security",
+    "sterling-virginia"
+  ],
+  "confidence_level": "medium",
+  "source_urls": [
+    "https://www.pbs.org/newshour/nation/trump-administration-says-redevelopment-will-close-dc-golf-course-for-4-years",
+    "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission"
+  ],
+  "social_title": "Dec. 5, 2026: estimated $310,000 in taxpayer-funded costs for a golf outing at Trump National Golf Club Washington DC"
+}
