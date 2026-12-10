@@ -1,0 +1,23 @@
+{
+  "location": "The White House, Washington, D.C.",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "category": "none",
+      "description": "The roll call for Dec. 6, 2026 shows the President at the White House for Executive Time, with an in-town pool and an afternoon travel/photo lid. No in-window source documents golf, resort travel, or other recreational activity on the target date, so no leisure-related federal outlay is counted under the methodology."
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Dec. 6, 2026: $0 in documented taxpayer-funded leisure costs. Trump was at the White House with no documented recreational travel or activity.",
+  "tags": [
+    "white-house",
+    "washington-dc",
+    "zero-cost-day",
+    "no-documented-leisure"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://archive.ph/gIOsF"
+  ]
+}
