@@ -1,0 +1,27 @@
+{
+  "location": "The White House and Capital One Arena, Washington, D.C.",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "description": "The President’s roll call shows official White House business during the day, followed by attendance with the First Lady at the 49th Annual Kennedy Center Honors at Capital One Arena that evening. In-window coverage describes a public official/cultural event in Washington, not recreational travel such as golf, resort travel, or personal leisure activity, so no leisure outlay is counted under the methodology.",
+      "category": "none"
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Dec. 7, 2026: $0 in documented taxpayer-funded leisure costs. Trump stayed in Washington for White House business and the Kennedy Center Honors, with no documented recreational travel or activity.",
+  "tags": [
+    "white-house",
+    "washington-dc",
+    "capital-one-arena",
+    "kennedy-center-honors",
+    "official-event",
+    "zero-cost-day",
+    "no-documented-leisure"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
+    "https://www.nbcnews.com/politics/donald-trump/trump-kennedy-center-honors-capital-one-arena-washington-rcna613395"
+  ]
+}
