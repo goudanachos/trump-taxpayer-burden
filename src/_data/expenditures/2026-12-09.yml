@@ -1,0 +1,22 @@
+{
+  "location": "The White House, Washington, D.C.",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "description": "The roll call for Dec. 9, 2026 places the President at the White House for policy and ceremonial events, including Hanukkah receptions and a menorah lighting in the East Room. No in-window source or schedule item documents golf, resort travel, or other recreational activity, so no leisure-related federal outlay is counted under the methodology.",
+      "category": "none"
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Dec. 9, 2026: $0 in documented taxpayer-funded leisure costs. Trump remained at the White House for meetings and Hanukkah events, with no documented recreational travel or activity.",
+  "tags": [
+    "white-house",
+    "washington-dc",
+    "hanukkah",
+    "zero-cost-day",
+    "no-documented-leisure"
+  ],
+  "confidence_level": "high",
+  "source_urls": []
+}
