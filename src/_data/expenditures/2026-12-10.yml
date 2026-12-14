@@ -1,0 +1,28 @@
+{
+  "location": "The White House and FBI Academy, Quantico, Virginia",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "category": "none",
+      "description": "The day's published schedule shows President Trump traveling from the White House to the FBI Academy in Quantico for remarks, then returning to the White House for a policy meeting, signing time, and the Congressional Ball. The in-window sources located document official presidential business and White House events, with no reporting of golf, resort travel, or other leisure/recreational activity on Dec. 10, 2026."
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Dec. 10, 2026: $0 in taxpayer-funded leisure costs found. Trump’s day was documented as official travel to the FBI Academy in Quantico and White House events, with no reported golf or resort/recreational activity.",
+  "tags": [
+    "zero-cost",
+    "official-travel",
+    "white-house",
+    "fbi-academy",
+    "quantico"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://whitehouse.gov/videos/president-trump-gaggles-with-press-upon-departure-from-the-white-house-dec-10-2026",
+    "https://whitehouse.gov/videos/president-trump-delivers-remarks-dec-10-2026",
+    "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-fbi-academy-graduation-ceremony-december-10-2026/",
+    "https://whitehouse.gov/videos/president-trump-and-the-first-lady-host-the-congressional-ball",
+    "https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime"
+  ]
+}
