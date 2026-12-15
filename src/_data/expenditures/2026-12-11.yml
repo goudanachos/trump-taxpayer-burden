@@ -1,0 +1,24 @@
+{
+  "location": "The White House, Washington, D.C.",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "category": "none",
+      "description": "The published schedule places President Trump at the White House throughout Dec. 11, 2026 for executive time, photo opportunities, policy meetings, signing time, and two Christmas receptions. In-window reporting also described his Florida departure as planned for the following day, so no golf, resort trip, or other leisure/recreational activity was documented on the target date itself."
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Dec. 11, 2026: $0 in taxpayer-funded leisure costs found. Trump remained at the White House for meetings and Christmas receptions, with Florida travel reported as starting the next day.",
+  "tags": [
+    "zero-cost",
+    "white-house",
+    "official-business",
+    "christmas-reception"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://www.whitehouse.gov/briefings-statements/",
+    "https://deseret.com/politics/2026/12/11/president-trump-travels-to-florida-for-three-weeks-global-summit-holidays-is-it-safe"
+  ]
+}
