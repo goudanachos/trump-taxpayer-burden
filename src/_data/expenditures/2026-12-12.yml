@@ -1,0 +1,35 @@
+{
+  "location": "MetLife Stadium, East Rutherford, New Jersey; later Mar-a-Lago, Palm Beach, Florida",
+  "activities": [
+    {
+      "name": "Attend Army-Navy Football Game",
+      "cost": 110000,
+      "description": "President Trump’s schedule and in-window news coverage document that he traveled from the White House to MetLife Stadium and attended the 127th Army-Navy Football Game on Dec. 12, 2026. Because this was a recreational sporting event rather than routine White House business, the authorized benchmark method counts the federal leisure outlay incurred that day: two short local motorcade legs in New Jersey and peak off-site Secret Service/staff protection for the off-site event, rounded to about $110,000 for the game stop itself.",
+      "category": "sporting-event"
+    },
+    {
+      "name": "Travel from Washington to New Jersey and onward to Mar-a-Lago after the game",
+      "cost": 810000,
+      "description": "The published schedule shows Air Force One flying Joint Base Andrews to Newark (1:05 PM–1:51 PM, about 0.77 flight hours) and later Newark to West Palm Beach (5:59 PM–8:14 PM, about 2.25 flight hours), followed by a motorcade to Mar-a-Lago. Using the provided VC-25A formula with a 0.5 domestic support factor, the two flight legs total about $804,740; adding a short Palm Beach motorcade and rounding yields about $810,000 in same-day leisure-related travel cost because the day ended with arrival at Trump’s Palm Beach property after the sporting event.",
+      "category": "travel"
+    }
+  ],
+  "total_cost": 920000,
+  "social_description": "Dec. 12, 2026: estimated $920,000 in taxpayer-funded leisure costs for Trump’s Army-Navy Game trip to New Jersey and same-day flight to Mar-a-Lago in Palm Beach.",
+  "tags": [
+    "army-navy-game",
+    "metlife-stadium",
+    "mar-a-lago",
+    "air-force-one",
+    "leisure-travel"
+  ],
+  "confidence_level": "medium",
+  "source_urls": [
+    "https://whitehouse.gov/videos/president-trump-gaggles-with-press-upon-arrival-at-newark-nj-dec-12-2026",
+    "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/",
+    "https://thehill.com/homenews/administration/6276512-live-trump-army-navy-government-shutdown/",
+    "https://patch.com/new-jersey/newarknj/trump-attends-army-navy-football-game-nj-flyovers-delays-executive-order",
+    "https://sports.yahoo.com/college-football/articles/horror-stories-emerge-army-vs-162802571.html"
+  ],
+  "social_title": "Dec. 12, 2026: estimated $920,000 in taxpayer-funded leisure costs for Trump’s Army-Navy Game trip to New Jersey and same-day flight to Mar-a-Lago in Palm Beach."
+}
