@@ -1,0 +1,34 @@
+{
+  "location": "Palm Beach and Doral, Florida",
+  "activities": [
+    {
+      "name": "Golf at Trump International Golf Club West Palm Beach",
+      "cost": 760000,
+      "description": "The schedule and in-window coverage document that President Trump traveled from Mar-a-Lago to Trump International Golf Club West Palm Beach at 8:39 AM, arrived at 8:46 AM, remained there until 1:57 PM, and returned to Mar-a-Lago at 2:04 PM on Dec. 13, 2026. Under the authorized benchmark method, a same-day leisure golf outing from an off-site presidential stay is costed using peak off-site Secret Service/staff protection ($300,000), two short local motorcade legs ($10,000 total), local law-enforcement assist when activated in Palm Beach ($60,000), plus up to 15% incidentals; that yields an estimated federal leisure outlay of about $760,000 for the golf day segment.",
+      "category": "golf"
+    },
+    {
+      "name": "Evening transfer from Palm Beach to Trump National Doral Miami",
+      "cost": 170000,
+      "description": "After returning from golf and later departing Mar-a-Lago, the president flew from West Palm Beach to Miami International Airport (5:46 PM departure shown in the schedule block, 6:12 PM arrival) and then took a motorcade to Trump National Doral Miami, where he arrived at 6:47 PM. Using the benchmark method for a short presidential air leg of about 0.43 flight hours on the VC-25A with domestic support factor 0.5, plus a local motorcade, the same-day travel tied to the off-site Trump-property stay is estimated at about $170,000.",
+      "category": "travel"
+    }
+  ],
+  "total_cost": 930000,
+  "social_description": "Dec. 13, 2026: estimated $930,000 in taxpayer-funded leisure costs for Trump’s golf outing in West Palm Beach and same-day flight to Trump National Doral Miami.",
+  "tags": [
+    "golf",
+    "trump-international-golf-club-west-palm-beach",
+    "mar-a-lago",
+    "trump-national-doral",
+    "florida"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://pbs.org/newshour/politics/trump-is-in-the-midst-of-a-lengthy-holiday-stay-in-florida-the-white-house-says-its-no-vacation",
+    "https://apnews.com/article/trump-christmas-trip-maralago-golf-528df4f85e9a1775124f48e6120fe65c",
+    "https://x.com/WHPressPool/status/2132029498212458769",
+    "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+  ],
+  "social_title": "Dec. 13, 2026: estimated $930,000 in taxpayer-funded leisure costs for Trump’s golf outing in West Palm Beach and same-day flight to Trump National Doral Miami"
+}
