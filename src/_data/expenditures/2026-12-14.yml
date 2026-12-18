@@ -1,0 +1,25 @@
+{
+  "location": "Trump National Doral Miami and Mar-a-Lago, Florida",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "category": "none",
+      "description": "The schedule places President Trump at Trump National Doral Miami for G20 events including a welcome ceremony, plenary session, leaders' lunch, and bilateral meetings, followed by travel to Mar-a-Lago for official G20 greetings, a photo opportunity, and a banquet dinner. Although the venues were Trump properties, the documented activities on Dec. 14, 2026 were official summit and diplomatic events rather than golf, resort leisure, or other recreational activity, so no leisure outlay is counted for this date."
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Dec. 14, 2026: $0 in taxpayer-funded leisure costs found. Trump was documented at G20 meetings in Doral and official summit events at Mar-a-Lago, with no reported recreational activity.",
+  "tags": [
+    "zero-cost",
+    "g20",
+    "official-business",
+    "doral",
+    "mar-a-lago"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://www.whitehouse.gov/briefings-statements/",
+    "https://www.reuters.com/world/us/trump-host-g20-summit-doral-mar-a-lago-2026-12-14/"
+  ]
+}
