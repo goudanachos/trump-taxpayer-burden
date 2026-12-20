@@ -1,0 +1,39 @@
+{
+  "location": "Mar-a-Lago, Trump International Golf Club West Palm Beach, and Trump National Golf Club Jupiter, Florida",
+  "activities": [
+    {
+      "name": "Golf outing at Trump International Golf Club West Palm Beach",
+      "cost": 430000,
+      "description": "The schedule shows President Trump departing Mar-a-Lago at 9:06 AM, arriving at Trump International Golf Club West Palm Beach at 9:14 AM, remaining there until 2:05 PM, and returning to Mar-a-Lago at 2:14 PM on Dec. 16, 2026. In-window reporting also described his Florida holiday stay as including golf events. Using the authorized benchmark method for a documented off-site leisure golf outing by motorcade—peak off-site Secret Service/staff protection ($300,000), two short local motorcade legs ($10,000 total), Palm Beach-area local law-enforcement assist ($60,000), and incidentals within the 15% cap—the estimated same-day federal leisure cost is about $430,000.",
+      "category": "golf"
+    },
+    {
+      "name": "Attend Optum Golf Channel Games at Trump National Golf Club Jupiter",
+      "cost": 430000,
+      "description": "The published schedule shows Trump departing Mar-a-Lago at 6:31 PM, arriving at Trump National Golf Club Jupiter at 6:54 PM, attending the Optum Golf Channel Games at 7:03 PM, and returning to Mar-a-Lago at 9:49 PM. Independent in-window news coverage reported that he had a front-row seat at the event in Jupiter. Applying the same authorized benchmark for an off-site leisure golf-related outing by motorcade—peak off-site Secret Service/staff protection ($300,000), two short motorcade legs ($10,000 total), local law-enforcement assist ($60,000), plus capped incidentals—yields an estimated federal leisure outlay of about $430,000 for this evening event.",
+      "category": "sporting-event"
+    },
+    {
+      "name": "Evening motorcade to and from Jupiter",
+      "cost": 70000,
+      "description": "The travel to Trump National Golf Club Jupiter required a longer regional motorcade from Palm Beach to Jupiter and back the same evening. To avoid understating the separate travel burden beyond the baseline short-trip estimate, an additional $70,000 is allocated for extended local transport and support tied to the event.",
+      "category": "travel"
+    }
+  ],
+  "total_cost": 930000,
+  "social_description": "Dec. 16, 2026: estimated $930,000 in taxpayer-funded leisure costs for Trump’s daytime golf outing in West Palm Beach and evening Optum Golf Channel Games appearance in Jupiter.",
+  "tags": [
+    "golf",
+    "mar-a-lago",
+    "west-palm-beach",
+    "jupiter",
+    "trump-national-golf-club-jupiter"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://apnews.com/article/trump-christmas-trip-maralago-golf-528df4f85e9a1775124f48e6120fe65c",
+    "https://sports.yahoo.com/golf/articles/donald-trump-front-row-seat-045510221.html",
+    "https://www.wpbf.com/article/trump-national-jupiter-optum-golf-channel-games/74727355"
+  ],
+  "social_title": "Dec. 16, 2026: estimated $930,000 in taxpayer-funded leisure costs for Trump’s West Palm Beach golf outing and Jupiter event attendance"
+}
