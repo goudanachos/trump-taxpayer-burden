@@ -1,0 +1,25 @@
+{
+  "location": "Mar-a-Lago, Palm Beach, Florida",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "category": "none",
+      "description": "The day’s schedule places President Trump at Mar-a-Lago for executive time, a policy meeting, an intelligence briefing, a live remote interview, and a working dinner. In-window reporting confirms he was in Palm Beach for an extended holiday-season stay, but I found no date-specific source documenting a golf outing, resort trip, or other leisure/recreational activity on 2026-12-17 itself."
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Dec. 17, 2026: Trump was at Mar-a-Lago for meetings, a phone-in business forum interview, briefing, and working dinner. No documented leisure or recreational travel/activity found for that date, so counted leisure cost is $0.",
+  "tags": [
+    "mar-a-lago",
+    "palm-beach",
+    "zero-cost-day",
+    "no-documented-leisure",
+    "official-business"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://apnews.com/article/trump-christmas-trip-maralago-golf-528df4f85e9a1775124f48e6120fe65c",
+    "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-maria-bartiromo-america-business-forum-telephone-december-17-2026/"
+  ]
+}
