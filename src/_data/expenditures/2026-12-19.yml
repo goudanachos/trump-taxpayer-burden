@@ -1,0 +1,27 @@
+{
+  "location": "Trump International Golf Club West Palm Beach and Mar-a-Lago, Florida",
+  "activities": [
+    {
+      "name": "Golf outing at Trump International Golf Club West Palm Beach",
+      "cost": 310000,
+      "category": "golf",
+      "description": "The White House pool schedule for 2026-12-19 shows President Trump departing Mar-a-Lago at 9:10 AM, arriving at Trump International Golf Club West Palm Beach at 9:19 AM, departing the club at 3:47 PM, and returning to Mar-a-Lago at 3:56 PM. Independent in-window news reporting also described Trump at the West Palm Beach golf club on Dec. 19. Using the benchmark method for a documented off-site leisure outing, I count peak off-site Secret Service and staff at $300,000 plus a local motorcade at $10,000 for the round trip; no flight leg is documented for this date."
+    }
+  ],
+  "total_cost": 310000,
+  "social_description": "Dec. 19, 2026: Trump made a documented golf trip from Mar-a-Lago to Trump International Golf Club West Palm Beach. Estimated taxpayer leisure cost: $310,000 ($300k off-site security + $10k local motorcade).",
+  "tags": [
+    "golf",
+    "mar-a-lago",
+    "west-palm-beach",
+    "motorcade",
+    "off-site-security",
+    "trump-property"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://chosun.com/english/world-en/2026/12/20/I4NICFREMNBN5GZ35BTAUZ65CE",
+    "https://www.themirror.com/news/us-news/natalie-harp-spending-christmas-mar-2140330"
+  ],
+  "social_title": "Dec. 19, 2026 Trump golf trip from Mar-a-Lago to West Palm Beach estimated at $310,000 in taxpayer costs"
+}
