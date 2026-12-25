@@ -1,0 +1,25 @@
+{
+  "location": "Mar-a-Lago, Palm Beach, Florida",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "category": "none",
+      "description": "The schedule places President Trump at Mar-a-Lago for executive time, policy meetings, and a public announcement on Trump Accounts, with no off-site club trip or other recreational event listed on 2026-12-21. In-window White House coverage corroborates his Mar-a-Lago-based official activity that day, and I found no date-specific reporting documenting golf or other leisure activity on the target date."
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Dec. 21, 2026: Trump remained at Mar-a-Lago for meetings and an announcement on Trump Accounts. No documented leisure or recreational activity was found for that date, so counted leisure cost is $0.",
+  "tags": [
+    "mar-a-lago",
+    "palm-beach",
+    "zero-cost-day",
+    "no-documented-leisure",
+    "official-business"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts",
+    "https://www.themirror.com/news/us-news/natalie-harp-spending-christmas-mar-2140330"
+  ]
+}
