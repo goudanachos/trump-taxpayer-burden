@@ -1,0 +1,27 @@
+{
+  "location": "Mar-a-Lago, Palm Beach, Florida",
+  "activities": [
+    {
+      "name": "No documented leisure/recreational activity",
+      "cost": 0,
+      "category": "none",
+      "description": "The schedule places President Trump at Mar-a-Lago for executive time, an intelligence briefing, a phone interview with Politico, and a working visit with Israeli Prime Minister Gadi Eisenkot. In-window Reuters, White House, and other same-week coverage corroborate the Mar-a-Lago diplomatic meeting, and I found no date-specific source documenting golf or other leisure/recreational activity on 2026-12-22."
+    }
+  ],
+  "total_cost": 0,
+  "social_description": "Dec. 22, 2026: Trump remained at Mar-a-Lago for briefings, a phone interview, and a working visit with Israel’s prime minister. No documented leisure or recreational activity was found for that date, so counted leisure cost is $0.",
+  "tags": [
+    "mar-a-lago",
+    "palm-beach",
+    "zero-cost-day",
+    "no-documented-leisure",
+    "official-business",
+    "israel-meeting"
+  ],
+  "confidence_level": "high",
+  "source_urls": [
+    "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+    "https://whitehouse.gov/videos/president-trump-participates-in-a-working-visit-with-the-prime-minister-of-the-state-of-israel",
+    "https://www.c-span.org/program/white-house-event/president-trump-greets-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago/689336"
+  ]
+}
